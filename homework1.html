@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <form>
+        <h2>Student Registration Form</h2>
+Full Name: <input type="text" name="studentName"><br><br>
+ Roll Number: <input type="Roll Number" name="Roll Number"><br><br>
+ Email ID:<input type="email" name="email"><br><br>
+ <!--Radio Buttons(only 1)-->
+ Gender: <input type="radio" name="gender" value="male">male
+ <input type="radio" name="gender" value="female">female<br><br>
+ <!--select dropdown-->
+ Branch:<select name="branch">
+    <option value="cse">CSE</option>
+    <option value="ece">ECE</option>
+    <option value="mech">MECH</option>
+    <option value="civil">CIVIL</option>
+    <option value="eee">EEE</option>
+ </select><br><br>
+ Year of Study:<select name="Year">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+ </select><br><br>
+ Hobbies:<input type="checkbox" name="hobbies" value="reading"/> Reading
+ <input type="checkbox" name="hobbies" value="music"/> music
+ <input type="checkbox" name="hobbies" value="sports"/> Sports
+ <input type="checkbox" name="hobbies" value="Drawing"/> Drawing<br><br>
+
+ <!--text area-->
+ Address:<br>
+ <textarea name="address" rows="4" cols="40"></textarea><br><br>
+ Phone Number: <input type="phone number" name="Phone Number"><br><br>
+ 
+ <!-- Buttons -->
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+    <button type="button" onclick="alert('Data Stored Successfully!')">Click Me</button>
+ 
+
+    </form>
+ 
+
+
+ 
+</body>
+</html>
